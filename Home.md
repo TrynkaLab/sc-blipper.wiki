@@ -4,4 +4,4 @@ sc-blipper is a Nextflow pipeline for post-QC analysis of (single cell) RNAseq d
 
 The pipeline is highly configurable, but defaults are designed to work out of the box for datasets of 50-100k cells. Larger objects are possible, but you will need to tweak the resource 'label' arguments for each process to allow for more memory. While the pipeline is easy to run with no real Nextflow experiance, instalattion may require some tweaking depending on your HPC configuration. There is a guide for instalation on this wiki. Currently we do not offer singularity containers, but this is on the todo list which should help greatly with portability. 
 
-⚠️ This wiki is currently being updated with the dev branch, so migh not reflect usage for previous versions!
+⚠️ This wiki is currently being updated together with the dev branch, so migh not reflect usage for previous versions!
